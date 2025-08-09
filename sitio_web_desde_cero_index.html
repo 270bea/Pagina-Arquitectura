@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estudio de Arquitectura</title>
+  <meta name="description" content="Portafolio y servicios de un estudio de arquitectura moderno.">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #f4f4f4;
+      --card: #ffffff;
+      --accent: #1b3a4b;
+      --muted: #6b7280;
+      --radius: 12px;
+      --max-width: 1100px;
+      --gap: 1.25rem;
+      font-family: 'Montserrat', sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#111;line-height:1.5}
+    .container{max-width:var(--max-width);margin:0 auto;padding:2rem}
+    header{background:var(--card);position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,0.05)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between}
+    nav ul{display:flex;gap:1rem;list-style:none;margin:0;padding:0}
+    nav a{color:inherit;text-decoration:none;font-weight:600}
+    .hero{display:grid;gap:2rem;align-items:center;padding:3rem 0}
+    .hero img{width:100%;border-radius:var(--radius)}
+    h1,h2,h3,h4{margin-top:0}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:var(--gap)}
+    .card{background:var(--card);padding:1rem;border-radius:var(--radius);box-shadow:0 6px 18px rgba(0,0,0,0.05)}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px;cursor:zoom-in;transition:transform .3s}
+    .gallery img:hover{transform:scale(1.03)}
+    iframe{width:100%;aspect-ratio:16/9;border:none;border-radius:var(--radius)}
+    footer{padding:2rem 0;color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav-inner">
+    <h2>ARQUITECTURA RIVERA</h2>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="container hero">
+    <div>
+      <h1>Diseñamos espacios que inspiran</h1>
+      <p>Especialistas en arquitectura residencial, comercial y urbana, combinando funcionalidad y estética.</p>
+    </div>
+    <img src="https://picsum.photos/id/1011/800/500" alt="Edificio moderno">
+  </section>
+
+  <section id="servicios" class="container">
+    <h2>Servicios</h2>
+    <div class="cards">
+      <div class="card"><h4>Diseño arquitectónico</h4><p>Proyectos personalizados para cada cliente.</p></div>
+      <div class="card"><h4>Remodelaciones</h4><p>Renovamos espacios con un enfoque moderno.</p></div>
+      <div class="card"><h4>Dirección de obra</h4><p>Supervisión completa para garantizar calidad.</p></div>
+    </div>
+  </section>
+
+  <section id="portafolio" class="container">
+    <h2>Portafolio</h2>
+    <div class="gallery">
+      <img src="https://picsum.photos/id/1025/600/400" alt="Proyecto 1">
+      <img src="https://picsum.photos/id/1031/600/400" alt="Proyecto 2">
+      <img src="https://picsum.photos/id/1043/600/400" alt="Proyecto 3">
+      <img src="https://picsum.photos/id/1050/600/400" alt="Proyecto 4">
+    </div>
+  </section>
+
+  <section id="videos" class="container">
+    <h2>Videos</h2>
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video de arquitectura"></iframe>
+  </section>
+
+  <section id="contacto" class="container">
+    <h2>Contacto</h2>
+    <p>Dirección: Calle Ejemplo 123, Ciudad</p>
+    <p>Teléfono: +34 600 123 456</p>
+    <p>Email: contacto@arquitecturarivera.com</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Arquitectura Rivera — Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
